@@ -1,0 +1,3 @@
+# 运行本游戏只需要 pygame（原 requirements.txt 是整台机器的 pip freeze，
+# 含 tensorflow / jupyter / opencv 等 100 行无关依赖，见 requirements.full.txt）
+pygame>=2.0
